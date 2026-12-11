@@ -1,5 +1,7 @@
 Project name: Guessing Game 
+
 Language: Python
+
 Description: A simple console based number guessing game.
 
 How to play:
